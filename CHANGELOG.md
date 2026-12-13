@@ -1,0 +1,7 @@
+# What’s New
+
+## 1.0.0 · 2026-12-13
+
+* Portada ilustrada con Emi, el colibrí y el gato del jardín nocturno.
+* Perfil en español e inglés con ejemplos de Buco, Tess y Cockpit.
+* Enlaces al portafolio, LinkedIn, correo y donaciones por PayPal.
