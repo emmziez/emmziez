@@ -1,5 +1,9 @@
 # What’s New
 
+## 1.0.2 · 2026-12-13
+
+* El enlace «Escríbeme» abre Gmail con mi dirección en el campo Para.
+
 ## 1.0.1 · 2026-12-13
 
 * Actualicé la presentación en español e inglés y los enlaces a los proyectos del portafolio.

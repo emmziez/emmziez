@@ -4,7 +4,7 @@
   <a href="https://emelie-portfolio.emelie-fve03.workers.dev/"><strong>Portafolio</strong></a> &nbsp; · &nbsp;
   <a href="https://emelie-portfolio.emelie-fve03.workers.dev/en/">English</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/emelie-rowland-9b50463b3/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:emelie.fve03@gmail.com">Escríbeme</a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=emelie.fve03%40gmail.com" title="Redactar en Gmail">Escríbeme</a>
 </p>
 
 En [**Tess**](https://emelie-portfolio.emelie-fve03.workers.dev/proyectos/tess/) me tocó pensar en quien toma tu pedido. Para el iPhone 13 mini amplié el área táctil de cada mesa a **44 × 44 puntos** sin cambiar el dibujo del salón.
