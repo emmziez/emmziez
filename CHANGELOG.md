@@ -1,5 +1,9 @@
 # What’s New
 
+## 1.0.3 · 2026-12-13
+
+* La portada y los enlaces del perfil llevan a [emmziez.github.io](https://emmziez.github.io/) en ambos idiomas.
+
 ## 1.0.2 · 2026-12-13
 
 * El enlace «Escríbeme» abre Gmail con mi dirección en el campo Para.

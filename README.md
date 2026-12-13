@@ -1,29 +1,29 @@
-<a href="https://emelie-portfolio.emelie-fve03.workers.dev/"><img width="100%" src="./assets/jardin.png" alt="¡Hola! Soy Emelie Rowland. Diseño gráfico, ilustración y código."></a>
+<a href="https://emmziez.github.io/"><img width="100%" src="./assets/jardin.png" alt="¡Hola! Soy Emelie Rowland. Diseño gráfico, ilustración y código."></a>
 
 <p align="center">
-  <a href="https://emelie-portfolio.emelie-fve03.workers.dev/"><strong>Portafolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://emelie-portfolio.emelie-fve03.workers.dev/en/">English</a> &nbsp; · &nbsp;
+  <a href="https://emmziez.github.io/"><strong>Portafolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://emmziez.github.io/en/">English</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/emelie-rowland-9b50463b3/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=emelie.fve03%40gmail.com" title="Redactar en Gmail">Escríbeme</a>
 </p>
 
-En [**Tess**](https://emelie-portfolio.emelie-fve03.workers.dev/proyectos/tess/) me tocó pensar en quien toma tu pedido. Para el iPhone 13 mini amplié el área táctil de cada mesa a **44 × 44 puntos** sin cambiar el dibujo del salón.
+En [**Tess**](https://emmziez.github.io/proyectos/tess/) me tocó pensar en quien toma tu pedido. Para el iPhone 13 mini amplié el área táctil de cada mesa a **44 × 44 puntos** sin cambiar el dibujo del salón.
 
-Trabajo en **Signal Interactive**, donde diseño [identidades y campañas](https://emelie-portfolio.emelie-fve03.workers.dev/archivo/). En **Cockpit Suite** programo interfaces con Rust y GPUI. Las pruebo en español e inglés, con el teclado y con el teléfono en una mano.
+Trabajo en **Signal Interactive**, donde diseño [identidades y campañas](https://emmziez.github.io/archivo/). En **Cockpit Suite** programo interfaces con Rust y GPUI. Las pruebo en español e inglés, con el teclado y con el teléfono en una mano.
 
 ### Dos detalles que puedes probar
 
-* En [**Cockpit**](https://emelie-portfolio.emelie-fve03.workers.dev/proyectos/cockpit/) puedes darle una regla a un chat o a todo el proyecto. Trabajé en esa distinción porque, en la agencia, lo que funciona para una marca puede ser un error para otra.
-* En [**mi jardín nocturno**](https://emelie-portfolio.emelie-fve03.workers.dev/#inicio), mueve el cursor cerca del gato o tócalo. Si te da curiosidad cómo lo hice, aquí están [el dibujo](https://github.com/emmziez/emmziez.github.io/blob/main/src/components/Garden.astro) y [el código que le da movimiento](https://github.com/emmziez/emmziez.github.io/blob/main/src/scripts/studio.ts).
+* En [**Cockpit**](https://emmziez.github.io/proyectos/cockpit/) puedes darle una regla a un chat o a todo el proyecto. Trabajé en esa distinción porque, en la agencia, lo que funciona para una marca puede ser un error para otra.
+* En [**mi jardín nocturno**](https://emmziez.github.io/#inicio), mueve el cursor cerca del gato o tócalo. Si te da curiosidad cómo lo hice, aquí están [el dibujo](https://github.com/emmziez/emmziez.github.io/blob/main/src/components/Garden.astro) y [el código que le da movimiento](https://github.com/emmziez/emmziez.github.io/blob/main/src/scripts/studio.ts).
 
 <details>
 <summary><strong>Read in English</strong></summary>
 
-I’m Emelie, a graphic designer, illustrator and UI developer. For [Tess](https://emelie-portfolio.emelie-fve03.workers.dev/en/proyectos/tess/), I thought about the person taking your order. I gave each table a touch target of 44 × 44 points on an iPhone 13 mini without changing the floor plan.
+I’m Emelie, a graphic designer, illustrator and UI developer. For [Tess](https://emmziez.github.io/en/proyectos/tess/), I thought about the person taking your order. I gave each table a touch target of 44 × 44 points on an iPhone 13 mini without changing the floor plan.
 
-I design brands and campaigns at Signal Interactive. I also build interfaces in Rust and GPUI for Cockpit Suite. Working across client accounts inspired one of my contributions to [Cockpit](https://emelie-portfolio.emelie-fve03.workers.dev/en/proyectos/cockpit/). You can choose whether an instruction belongs to a single chat or the whole project.
+I design brands and campaigns at Signal Interactive. I also build interfaces in Rust and GPUI for Cockpit Suite. Working across client accounts inspired one of my contributions to [Cockpit](https://emmziez.github.io/en/proyectos/cockpit/). You can choose whether an instruction belongs to a single chat or the whole project.
 
-Visit [my portfolio](https://emelie-portfolio.emelie-fve03.workers.dev/en/) and try moving your cursor near the cat in the garden. On a phone, give it a tap.
+Visit [my portfolio](https://emmziez.github.io/en/) and try moving your cursor near the cat in the garden. On a phone, give it a tap.
 
 </details>
 
