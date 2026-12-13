@@ -7,7 +7,7 @@
   <a href="mailto:emelie.fve03@gmail.com">Escríbeme</a>
 </p>
 
-En [**Buco**](https://emelie-portfolio.emelie-fve03.workers.dev/#buco) dibujé una hamburguesa y una porción de pizza para ayudarte a elegir dónde comer. En [**Tess**](https://emelie-portfolio.emelie-fve03.workers.dev/proyectos/tess/) me tocó pensar en quien toma tu pedido. Para el iPhone 13 mini amplié el área táctil de cada mesa a **44 × 44 puntos** sin cambiar el dibujo del salón.
+En [**Tess**](https://emelie-portfolio.emelie-fve03.workers.dev/proyectos/tess/) me tocó pensar en quien toma tu pedido. Para el iPhone 13 mini amplié el área táctil de cada mesa a **44 × 44 puntos** sin cambiar el dibujo del salón.
 
 Trabajo en **Signal Interactive**, donde diseño [identidades y campañas](https://emelie-portfolio.emelie-fve03.workers.dev/archivo/). En **Cockpit Suite** programo interfaces con Rust y GPUI. Las pruebo en español e inglés, con el teclado y con el teléfono en una mano.
 
@@ -19,7 +19,7 @@ Trabajo en **Signal Interactive**, donde diseño [identidades y campañas](https
 <details>
 <summary><strong>Read in English</strong></summary>
 
-I’m Emelie, a graphic designer, illustrator and UI developer. For [Buco](https://emelie-portfolio.emelie-fve03.workers.dev/en/#buco), I drew a burger and a slice of pizza to help you pick a restaurant. For [Tess](https://emelie-portfolio.emelie-fve03.workers.dev/en/proyectos/tess/), I thought about the person taking your order. I gave each table a touch target of 44 × 44 points on an iPhone 13 mini without changing the floor plan.
+I’m Emelie, a graphic designer, illustrator and UI developer. For [Tess](https://emelie-portfolio.emelie-fve03.workers.dev/en/proyectos/tess/), I thought about the person taking your order. I gave each table a touch target of 44 × 44 points on an iPhone 13 mini without changing the floor plan.
 
 I design brands and campaigns at Signal Interactive. I also build interfaces in Rust and GPUI for Cockpit Suite. Working across client accounts inspired one of my contributions to [Cockpit](https://emelie-portfolio.emelie-fve03.workers.dev/en/proyectos/cockpit/). You can choose whether an instruction belongs to a single chat or the whole project.
 
